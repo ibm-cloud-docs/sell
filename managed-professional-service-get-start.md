@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-09-30"
+lastupdated: "2026-11-30"
 
 keywords: managed professional services, getting started, partner center, partner center sell, global catalog
 
@@ -147,5 +147,5 @@ Now that you completed the onboarding tasks, you're ready to manage published en
 - To manage published engagements as a client, see [Consuming managed professional services as a client](/docs/sell?topic=sell-consume-mps-client).
 - To manage published engagements as a Business Partner, see [Administering managed professional services as an IBM Business Partner](/docs/sell?topic=sell-consume-mps-partner).
 
-To get an overview of all the tasks involved in the process, see the [Checklist for selling managed professional services on {{site.data.keyword.cloud_notm}}](/docs/sell?topic=sell-checklist-mps&interface=ui).
+To get an overview of all the tasks involved in the process, see [Onboarding checklist for {{site.data.keyword.cloud_notm}} managed professional services](/docs/sell?topic=sell-checklist-mps&interface=ui).
 {: tip}

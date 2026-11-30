@@ -3,7 +3,7 @@
 copyright:
   years: 2021, 2026
 
-lastupdated: "2026-11-25"
+lastupdated: "2026-11-30"
 
 keywords: onboard software, third-party software, sell on IBM Cloud, partner center, operator, validate, test, Red Hat OpenShift cluster, bundle, Kubernetes cluster, product details, catalog listing, support, pricing, BYOL
 
@@ -18,7 +18,7 @@ completion-time: 15m
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Defining the product details of your Certified Operator bundle
+# Defining product details for a Certified Operator bundle in {{site.data.keyword.cloud_notm}}
 {: #bundle-define}
 {: toc-content-type="tutorial"}
 {: toc-completion-time="15m"}
@@ -26,7 +26,7 @@ completion-time: 15m
 Operator onboarding, publishing, discovery, and installation capabilities in the {{site.data.keyword.cloud_notm}} catalog are deprecated and will be removed on March 31, 2027. To continue discovering and installing operators for {{site.data.keyword.openshiftshort}} environments, migrate to {{site.data.keyword.redhat_notm}} OperatorHub. Operators that are already installed in clusters continue to run after March 31, 2027, but {{site.data.keyword.IBM_notm}} no longer provides support, maintenance, or updates for operators distributed through the {{site.data.keyword.cloud_notm}} catalog.
 {: deprecated}
 
-This tutorial walks you through the steps for defining the details of an Operator bundle in {{site.data.keyword.cloud}} Partner Center. By completing this tutorial, you review and sign the {{site.data.keyword.IBM}} Digital Platform Reseller Agreement, and define your catalog entry and product page, pricing model, and support experience.
+Learn how to define the product details of your Operator bundle in {{site.data.keyword.cloud}} Partner Center, including the catalog entry, pricing model, and support experience.
 {: shortdesc}
 
 This tutorial is one of four in a series that demonstrates how to onboard and publish a sample Operator bundle from the {{site.data.keyword.openshiftshort}} Certified registry. It uses a fictitious company that's called *Example Corp*. As you complete the tutorial, adapt each step to fit your product's needs.
