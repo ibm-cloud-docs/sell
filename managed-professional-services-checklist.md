@@ -4,7 +4,7 @@ copyright:
 
   years: 2025, 2026
 
-lastupdated: "2026-06-30"
+lastupdated: "2026-11-30"
 
 keywords: end-to-end, managed professional services, checklist, requirements, partners, global catalog, partner center sell
 
@@ -14,7 +14,7 @@ subcollection: sell
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Checklist for selling managed professional services on {{site.data.keyword.cloud_notm}}
+# Onboarding checklist for {{site.data.keyword.cloud_notm}} managed professional services
 {: #checklist-mps}
 
 Use the following checklist to track all the tasks that are required to successfully onboard and sell managed professional services on {{site.data.keyword.cloud}}.

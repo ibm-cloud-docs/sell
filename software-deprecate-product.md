@@ -3,7 +3,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-04-08"
+lastupdated: "2026-11-30"
 
 keywords: deprecate software, suspend, remove, delete
 
@@ -16,8 +16,10 @@ subcollection: sell
 # Deprecating software from the {{site.data.keyword.cloud_notm}} catalog
 {: #deprecate-product}
 
-If you need to permanently delete your product or version from the {{site.data.keyword.cloud}} catalog, deprecate it first. Your product remains available for use during a 90-day deprecation period and is removed after 90 days.
+Learn how to deprecate your product or version from the {{site.data.keyword.cloud}} catalog before you permanently delete it.
 {: shortdesc}
+
+Your product remains available for use during a 90-day deprecation period and is removed after 90 days.
 
 Deprecating your product or version permanently deletes it from the {{site.data.keyword.cloud_notm}} catalog. If you want to temporarily remove your product from the catalog, suspend it instead.
 {: note}
